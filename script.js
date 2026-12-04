@@ -20,7 +20,7 @@ if (crtPower && crtScreen) {
     if (alternate) {
       label.textContent = 'channel open ✓';
       strong.innerHTML = 'message ready<span class="blink-cursor">_</span>';
-      small.textContent = 'email · gitlab · linkedin';
+      small.textContent = 'email · github';
     } else {
       label.textContent = 'new connection?';
       strong.innerHTML = 'say hello<span class="blink-cursor">_</span>';
