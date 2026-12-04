@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mini apps web — Sandra Salazar</title><link rel="stylesheet" href="project.css"></head><body style="--accent:#ffe08b"><div class="noise" aria-hidden="true"></div><main class="project-page"><div class="project-shell"><a class="back-link" href="../index.html#projects">← volver al jardín</a><section class="case-hero"><p class="case-kicker">SPRING BOOT · MVC · THYMELEAF</p><h1>Mini apps web</h1><p class="case-summary">Pequeñas aplicaciones para entender cómo se conectan rutas, controladores, parámetros y vistas. Aquí entran ejercicios como paginación, búsquedas y un conversor de moneda.</p><div class="case-tags"><span>Spring Boot</span><span>MVC</span><span>Thymeleaf</span><span>GET / POST</span><span>HTML</span></div></section><section class="case-grid"><article class="case-card"><h2>Qué estoy practicando</h2><ul><li>Crear endpoints con @GetMapping y @PostMapping.</li><li>Recoger datos con @RequestParam.</li><li>Pasar información a la vista con Model.</li><li>Trabajar formularios y navegación.</li></ul></article><article class="case-card"><h2>Un vistazo al código</h2><pre class="code-note"><code>@PostMapping("/conversorRes")
+public String convertir(
+    @RequestParam double cantidad,
+    Model model
+) {
+    model.addAttribute("resultado", cantidad * tasa);
+    return "resultado";
+}</code></pre></article></section><section class="case-next"><div><p class="case-kicker">NEXT</p><strong>Próximo brote: separar lógica de negocio del controlador.</strong></div><a class="button button-primary" href="../index.html#projects">Ver otros proyectos</a></section></div></main></body></html>
