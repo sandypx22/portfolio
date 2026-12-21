@@ -1,4 +1,4 @@
-# Sandra Salazar — Whimsical Web Garden
+# Sandra Salazar — Whimsical Portfolio
 
 Portfolio estático hecho con HTML, CSS y JavaScript puro.
 
