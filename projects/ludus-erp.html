@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="LudusERP: tienda y ERP de videojuegos hecho en equipo. Proyecto de Sandra Salazar." />
+  <title>LudusERP — Sandra Salazar</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .ludus-hero{padding-top:80px;padding-bottom:40px}
+    .ludus-hero h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,5rem);line-height:.95;letter-spacing:-.05em;margin:0 0 18px}
+    .ludus-hero h1 span{color:var(--pink-dark)}
+    .ludus-lead{max-width:700px;color:var(--muted);line-height:1.75;font-size:1.03rem;margin:0}
+    .ludus-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+    .ludus-tags span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;font-family:var(--mono);font-size:.73rem;background:rgba(255,255,255,.18)}
+    .ludus-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:10px}
+    .ludus-shot{margin:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--paper-2);box-shadow:var(--shadow)}
+    .ludus-shot a{display:block;background:#1a1520}
+    .ludus-shot img{width:100%;height:260px;object-fit:cover;object-position:top;transition:transform .3s ease}
+    .ludus-shot:hover img{transform:scale(1.03)}
+    .ludus-shot figcaption{padding:14px 18px 18px}
+    .ludus-shot figcaption b{display:block;font-family:var(--serif);font-size:1.2rem;letter-spacing:-.02em;margin-bottom:4px}
+    .ludus-shot figcaption span{color:var(--muted);font-size:.9rem;line-height:1.5}
+    .ludus-part{margin-top:20px;padding:34px;border:1px solid var(--line);border-radius:28px;background:#314035;color:#fff8e8;box-shadow:var(--shadow)}
+    .ludus-part h2{font-family:var(--serif);font-size:2.2rem;letter-spacing:-.04em;margin:0 0 18px}
+    .ludus-part ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .ludus-part li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);line-height:1.55;color:#dcd7c8}
+    .ludus-part li b{color:#fff8e8}
+    .ludus-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    @media(max-width:760px){.ludus-gallery{grid-template-columns:1fr}.ludus-shot img{height:220px}.ludus-part{padding:24px}}
+  </style>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span class="brand-pixel">✦</span><span>Sandra Salazar</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="../index.html#about">sobre mí</a><a href="../index.html#projects">proyectos</a><a href="../index.html#toolbox">toolbox</a><a href="../index.html#contact">contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section ludus-hero">
+      <p class="eyebrow">proyecto en equipo · A01</p>
+      <h1>Ludus<span>ERP</span></h1>
+      <p class="ludus-lead">Tienda y ERP de videojuegos hecho en equipo de tres personas. Tiene una tienda para clientes y paneles internos con distintos roles: gestor de clientes, de productos, de inventario y administrador.</p>
+      <div class="ludus-tags"><span>Spring Boot</span><span>Spring Security</span><span>Thymeleaf</span><span>JPA</span><span>MySQL</span><span>Stripe</span><span>WebSockets</span><span>Docker</span></div>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+      <div class="section-heading"><span class="section-number">01</span><div><p class="eyebrow">capturas</p><h2>Así se ve</h2></div></div>
+      <div class="ludus-gallery">
+        <figure class="ludus-shot">
+          <a href="../assets/Login.png" target="_blank" rel="noopener"><img src="../assets/Login.png" alt="Pantalla de inicio de sesión de LudusERP" loading="lazy"></a>
+          <figcaption><b>Inicio de sesión</b><span>Acceso por roles con Spring Security. Cada usuario ve su propia parte de la aplicación.</span></figcaption>
+        </figure>
+        <figure class="ludus-shot">
+          <a href="../assets/CatalogoClientes.png" target="_blank" rel="noopener"><img src="../assets/CatalogoClientes.png" alt="Catálogo de videojuegos de LudusERP" loading="lazy"></a>
+          <figcaption><b>Catálogo</b><span>Listado de juegos con filtros por género, plataforma, precio y PEGI, y ofertas.</span></figcaption>
+        </figure>
+        <figure class="ludus-shot">
+          <a href="../assets/vistaJuego.png" target="_blank" rel="noopener"><img src="../assets/vistaJuego.png" alt="Página de detalle de un videojuego" loading="lazy"></a>
+          <figcaption><b>Ficha del juego</b><span>Detalle de cada videojuego y opción de añadirlo a la cesta.</span></figcaption>
+        </figure>
+        <figure class="ludus-shot">
+          <a href="../assets/GestionPagoJuego.png" target="_blank" rel="noopener"><img src="../assets/GestionPagoJuego.png" alt="Pantalla de gestión del pago de un juego" loading="lazy"></a>
+          <figcaption><b>Cesta y pago</b><span>Proceso de compra con pago por Stripe y asignación de claves de licencia.</span></figcaption>
+        </figure>
+        <figure class="ludus-shot">
+          <a href="../assets/VistaAdmin.png" target="_blank" rel="noopener"><img src="../assets/VistaAdmin.png" alt="Panel de administración de LudusERP" loading="lazy"></a>
+          <figcaption><b>Panel de administración</b><span>Vista interna del administrador para gestionar la aplicación.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:20px">
+      <div class="ludus-part">
+        <h2>Mi parte del proyecto</h2>
+        <ul>
+          <li><b>Departamentos:</b> CRUD completo (alta, listado, modificación y borrado).</li>
+          <li><b>Módulo de clientes:</b> listado con buscador y filtros, activar o inactivar cuentas, eliminar con confirmación, aviso de cuenta inactiva y solicitud de activación. Al activar una cuenta, el cliente recibe un correo.</li>
+          <li><b>Cesta y pedidos:</b> una unidad por juego y usuario, asignación de claves de licencia y pago con Stripe.</li>
+          <li><b>Reserva de claves:</b> al iniciar el pago, con bloqueo pesimista para que dos clientes no reciban la misma clave.</li>
+          <li><b>Avisos:</b> correo al gestor de inventario cuando queda poco stock, y notificaciones en tiempo real con WebSockets.</li>
+        </ul>
+      </div>
+      <div class="ludus-actions">
+        <a class="button button-primary" href="https://github.com/sandypx22/LudusERP" target="_blank" rel="noopener">ver el repositorio ↗</a>
+        <a class="button button-ghost" href="../index.html#projects">← volver a proyectos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Sandra Salazar</span><span>hecho con HTML, CSS, JS y demasiadas ganas de decorar</span></footer>
+  <script>
+    try { if (localStorage.getItem('sandra-theme') === 'dusk') document.body.classList.add('dusk'); } catch (e) {}
+  </script>
+</body>
+</html>
