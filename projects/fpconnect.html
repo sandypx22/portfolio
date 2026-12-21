@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="FPConnect: app Android para buscar prácticas de FP, en desarrollo con Vincent y Nathan. Proyecto de Sandra Salazar." />
+  <title>FPConnect — Sandra Salazar</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .ludus-hero{padding-top:80px;padding-bottom:40px}
+    .ludus-hero h1{font-family:var(--serif);font-size:clamp(2.6rem,6vw,5rem);line-height:.95;letter-spacing:-.05em;margin:0 0 18px}
+    .ludus-hero h1 span{color:var(--pink-dark)}
+    .ludus-lead{max-width:700px;color:var(--muted);line-height:1.75;font-size:1.03rem;margin:0}
+    .ludus-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+    .ludus-tags span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;font-family:var(--mono);font-size:.73rem;background:rgba(255,255,255,.18)}
+    .ludus-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:10px}
+    .ludus-shot{margin:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--paper-2);box-shadow:var(--shadow)}
+    .ludus-shot a{display:block;background:#1a1520}
+    .ludus-shot img{width:100%;height:260px;object-fit:cover;object-position:top;transition:transform .3s ease}
+    .ludus-shot:hover img{transform:scale(1.03)}
+    .ludus-shot figcaption{padding:14px 18px 18px}
+    .ludus-shot figcaption b{display:block;font-family:var(--serif);font-size:1.2rem;letter-spacing:-.02em;margin-bottom:4px}
+    .ludus-shot figcaption span{color:var(--muted);font-size:.9rem;line-height:1.5}
+    .ludus-part{margin-top:20px;padding:34px;border:1px solid var(--line);border-radius:28px;background:#314035;color:#fff8e8;box-shadow:var(--shadow)}
+    .ludus-part h2{font-family:var(--serif);font-size:2.2rem;letter-spacing:-.04em;margin:0 0 18px}
+    .ludus-part ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+    .ludus-part li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);line-height:1.55;color:#dcd7c8}
+    .ludus-part li b{color:#fff8e8}
+    .ludus-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .fp-badge{display:inline-block;margin-bottom:16px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#ffb4cf;font-family:var(--mono);font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .fp-note{margin:0 0 18px;max-width:700px;color:var(--muted);line-height:1.7}
+    .fp-stack{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:10px}
+    .fp-card{padding:22px 24px;border:1px solid var(--line);border-radius:22px;background:var(--paper-2);box-shadow:var(--shadow)}
+    .fp-card small{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark);margin-bottom:8px}
+    .fp-card h3{font-family:var(--serif);font-size:1.3rem;letter-spacing:-.03em;margin:0 0 8px}
+    .fp-card p{margin:0;color:var(--muted);line-height:1.65;font-size:.94rem}
+    .fp-reqs{list-style:none;margin:0;padding:0;display:grid;gap:0}
+    .fp-reqs li{padding:15px 4px;border-bottom:1px solid var(--line);line-height:1.6;color:var(--muted)}
+    .fp-reqs li b{display:block;font-family:var(--serif);font-size:1.1rem;color:var(--ink);letter-spacing:-.02em;margin-bottom:2px}
+    .fp-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:10px}
+    .fp-phone img{width:100%;height:auto;aspect-ratio:390/560;object-fit:cover;object-position:top}
+    .fp-phone figcaption{padding:12px 14px 16px}.fp-phone figcaption b{font-size:1.05rem}.fp-phone figcaption span{font-size:.82rem}
+    @media(max-width:980px){.fp-gallery{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:760px){.fp-stack{grid-template-columns:1fr}}
+    @media(max-width:760px){.ludus-gallery{grid-template-columns:1fr}.ludus-shot img{height:220px}.fp-phone img{height:auto}.ludus-part{padding:24px}}
+  </style>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span class="brand-pixel">✦</span><span>Sandra Salazar</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="../index.html#about">sobre mí</a><a href="../index.html#projects">proyectos</a><a href="../index.html#toolbox">toolbox</a><a href="../index.html#contact">contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section ludus-hero">
+      <span class="fp-badge">en desarrollo</span>
+      <p class="eyebrow">proyecto en equipo · A02</p>
+      <h1>FP<span>Connect</span></h1>
+      <p class="ludus-lead">App Android para buscar prácticas de FP, para cualquier instituto y cualquier ciclo. El profesor es siempre el intermediario entre el alumno y la empresa. La estamos haciendo en equipo con Vincent y Nathan, con Kotlin en Android Studio. Todavía está en desarrollo.</p>
+      <div class="ludus-tags"><span>Kotlin</span><span>Android Studio</span><span>Jetpack Compose</span><span>Material 3</span><span>MVVM</span><span>Firebase Auth</span><span>Cloud Firestore</span><span>Firebase Storage</span><span>Scrum · Jira</span><span>Figma</span></div>
+      <div class="ludus-actions" style="margin-top:26px">
+        <a class="button button-primary" href="https://github.com/sandypx22/Proyecto2App" target="_blank" rel="noopener">ver el repositorio ↗</a>
+      </div>
+    </section>
+
+    
+
+    <section class="section" style="padding-top:20px">
+      <div class="section-heading"><span class="section-number">01</span><div><p class="eyebrow">tecnología</p><h2>Con qué lo estamos construyendo</h2></div></div>
+      <p class="fp-note">Estas son las tecnologías con las que trabajamos. Pueden cambiar mientras el proyecto avanza.</p>
+      <div class="fp-stack">
+        <div class="fp-card"><small>Kotlin · Android Studio</small><h3>Lenguaje y entorno</h3><p>App nativa de Android escrita en Kotlin y desarrollada en Android Studio.</p></div>
+        <div class="fp-card"><small>Jetpack Compose · Material 3</small><h3>Interfaz</h3><p>Interfaz declarativa con Compose, con el mismo diseño en todas las pantallas, adaptada a distintos tamaños de móvil y con Bottom Navigation para las funciones principales.</p></div>
+        <div class="fp-card"><small>Firebase Authentication</small><h3>Autenticación</h3><p>Inicio de sesión con correo y contraseña, registro de usuarios y recuperación de la contraseña.</p></div>
+        <div class="fp-card"><small>Cloud Firestore · Firebase Storage</small><h3>Datos y ficheros</h3><p>Base de datos NoSQL para los datos de la app (ciclos, ofertas, valoraciones y puntuaciones) y almacenamiento de las imágenes en Firebase, con sus reglas de seguridad.</p></div>
+        <div class="fp-card"><small>MVVM · paquetes</small><h3>Arquitectura</h3><p>Código organizado en paquetes y capas, con clases, interfaces y métodos bien separados, sin código repetido y documentado con comentarios en cabeceras.</p></div>
+        <div class="fp-card"><small>Validación · accesibilidad · idiomas</small><h3>Calidad</h3><p>Todo lo que escribe el usuario se valida y se filtra, los errores se gestionan con mensajes claros, hay modo de texto grande y alto contraste, y la app está en catalán, castellano e inglés.</p></div>
+        <div class="fp-card"><small>Scrum · Jira · Slack · Git</small><h3>Forma de trabajar</h3><p>Sprints con epics, historias y tareas en Jira, comunicación por Slack y control de versiones con Git.</p></div>
+        <div class="fp-card"><small>Uno por integrante</small><h3>Extras del equipo</h3><p>Cada persona del equipo añade una funcionalidad extra sobre el mínimo exigido, como autenticación con Google, notificaciones, gestos, sensores o biometría.</p></div>
+      </div>
+    </section>
+
+    
+
+    
+    <section class="section" style="padding-top:20px">
+      <div class="ludus-part">
+        <h2>En qué punto está</h2>
+        <ul>
+          <li><b>Hecho:</b> el prototipo de las vistas, diseñado en Figma.</li>
+          <li><b>En marcha:</b> la app en Kotlin con Jetpack Compose, que vamos construyendo a partir del prototipo.</li>
+          <li><b>Por venir:</b> el resto de funciones. El diseño, los colores y las pantallas pueden cambiar por el camino.</li>
+        </ul>
+      </div>
+      <div class="ludus-actions">
+        <a class="button button-ghost" href="../index.html#projects">← volver a proyectos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© 2026 Sandra Salazar</span><span>hecho con HTML, CSS, JS y demasiadas ganas de decorar</span></footer>
+  <script>
+    try { if (localStorage.getItem('sandra-theme') === 'dusk') document.body.classList.add('dusk'); } catch (e) {}
+  </script>
+</body>
+</html>

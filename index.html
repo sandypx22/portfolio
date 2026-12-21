@@ -14,15 +14,15 @@
   <header class="site-header">
     <a class="brand" href="#top"><span class="brand-pixel">✦</span><span>Sandra Salazar</span></a>
     <nav class="main-nav" aria-label="Navegación principal">
-      <a href="#about">sobre mí</a><a href="#projects">proyectos</a><a href="#toolbox">toolbox</a><a href="#contact">contacto</a>
+    <a href="#about">sobre mí</a><a href="#ia">IA</a><a href="#projects">proyectos</a><a href="#toolbox">toolbox</a><a href="#contact">contacto</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar ambiente"><span class="theme-dot"></span><span class="theme-text">dusk</span></button>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar ambiente"><span class="theme-dot"></span><span class="theme-text">Oscuro</span></button>
   </header>
  
   <main id="top">
     <section class="hero section">
       <div class="hero-copy">
-        <p class="eyebrow">DAM · Java · Spring Boot · Kotlin · Android</p>
+        <p class="eyebrow">DAM · Java · Spring Boot · Kotlin · Android · Agentes de IA</p>
         <div class="retro-badge" aria-hidden="true">
           <span class="retro-badge-icon">▣</span>
           <span>web_garden.exe</span>
@@ -34,30 +34,38 @@
         <div class="mini-status"><span class="status-light"></span><span>ahora mismo: aprendiendo, programando y rompiendo cosas hasta entenderlas</span></div>
       </div>
  
-      <div class="hero-scene" aria-label="Ilustración decorativa tipo jardín digital">
-        <div class="scene-sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
-        <div class="pixel-house"><div class="house-roof"></div><div class="house-body"><span class="house-window left"></span><span class="house-window right"></span><span class="house-door"></span></div></div>
-        <img class="sprite sprite-ladybug float-a" src="assets/ladybug.svg" alt=""><img class="sprite sprite-flower float-b" src="assets/flower.svg" alt=""><img class="sprite sprite-sprout float-c" src="assets/sprout.svg" alt=""><img class="sprite sprite-star float-d" src="assets/star.svg" alt="">
-        <div class="scene-label label-one">build</div><div class="scene-label label-two">learn</div><div class="scene-label label-three">repeat</div>
-        <div class="pixel-path"><span></span><span></span><span></span><span></span><span></span></div>
-      </div>
+     <div class="hero-scene hero-pixel">
+  <img src="assets/escritorio-pixel.svg" alt="Habitación de noche en pixel art con escritorio, gato dormido y un hada">
+</div>
     </section>
  
     <section class="about section" id="about">
       <img class="section-float float-folder" src="assets/folder.svg" alt="" aria-hidden="true">
       <div class="scrap-note scrap-note-one" aria-hidden="true">not a template<br><strong>still growing ✦</strong></div>
-      <div class="section-heading"><span class="section-number">01</span><div><p class="eyebrow">un poquito sobre mí</p><h2>No busco hacer una web seria por obligación.</h2></div></div>
+              <div class="section-heading"><span class="section-number">01</span><div><p class="eyebrow">sobre mí</p><h2>Programadora en formación, con experiencia de cara al cliente.</h2></div></div>
       <div class="about-layout">
         <div class="about-story">
-          <p class="big-copy">Quiero ser programadora y me interesa especialmente entender cómo se construyen las cosas por dentro: desde la lógica de Java hasta una interfaz que se sienta bonita.</p>
-          <p>Vengo de trabajar con clientes, incidencias, métricas y herramientas corporativas. Ahora estoy enfocando toda esa experiencia hacia software: programación orientada a objetos, Git, bases de datos, Spring Boot, sockets, concurrencia y desarrollo web, y ahora también Android con Kotlin.</p>
-          <p>Este sitio está hecho para crecer conmigo. No pretende fingir que ya sé todo; pretende enseñar bien lo que sí sé hacer, cómo pienso y cómo evolucionan mis proyectos.</p>
+                    <p class="big-copy">Soy estudiante de 2º de DAM y quiero dedicarme al desarrollo de software. Me interesa entender cómo se construyen las cosas por dentro, desde la lógica del backend hasta una interfaz clara y cuidada.</p>
+                   <p>Vengo de trabajar con clientes, incidencias, métricas y herramientas corporativas, y ahora enfoco esa experiencia hacia el software. Trabajo con Java, Spring Boot, bases de datos SQL y NoSQL, APIs REST, Git, y estoy aprendiendo Android con Kotlin y Jetpack Compose. También hago agentes de IA y automatizaciones.</p>
+                    <p>Busco prácticas en FP dual intensiva. Este portfolio recoge mis proyectos y va creciendo conforme aprendo.</p>
           <div class="tiny-tags"><span>Java</span><span>interfaces</span><span>backend</span><span>datos</span><span>pixel art</span><span>webs raritas</span></div>
         </div>
         <aside class="field-note"><div class="tape"></div><p class="note-title">FIELD NOTE / SANDRA</p><dl><div><dt>base</dt><dd>Terrassa · Barcelona</dd></div><div><dt>estudiando</dt><dd>2º DAM</dd></div><div><dt>mood</dt><dd>curious + building</dd></div><div><dt>fav palette</dt><dd>pink · green · brown</dd></div></dl><div class="note-doodle">⌁ ✿ ⌁</div></aside>
       </div>
     </section>
  
+        <section class="ia section" id="ia">
+      <div class="section-heading"><span class="section-number">IA</span><div><p class="eyebrow">inteligencia artificial</p><h2>Lo que hago con IA</h2></div></div>
+      <p class="section-lead">Uso la IA como una herramienta más de programación: para construir cosas útiles, automatizar tareas repetitivas y entender mejor los datos.</p>
+      <div class="ia-grid">
+        <div class="ia-card ia-main"><span class="ia-tag">agentes</span><h3>Agentes de IA</h3><p>Sé crear agentes que se reparten el trabajo. Mi proyecto es un asistente de Warframe con un jefe (el Cefalón) y agentes especializados: traductor, explorador, mercader, ingeniero e inventario.</p><a class="project-link" href="projects/asistente-warframe.html">ver el proyecto <span>↗</span></a></div>
+        <div class="ia-card"><span class="ia-tag">automatización</span><h3>Informes y correos</h3><p>He automatizado cosas como informes y resúmenes de correos con IA. Son tareas básicas, pero ahorran tiempo.</p></div>
+        <div class="ia-card"><span class="ia-tag">prompts</span><h3>Prompts</h3><p>Sé escribir prompts claros y con contexto para que la IA responda de forma útil.</p></div>
+        <div class="ia-card"><span class="ia-tag">microsoft</span><h3>Microsoft Graph</h3><p>Conozco Microsoft Graph y las Graph API en general.</p></div>
+        <div class="ia-card"><span class="ia-tag">scripts</span><h3>Scripts</h3><p>Sé hacer scripts de automatización, como el de conexión con AWS que usamos en LudusERP.</p></div>
+      </div>
+    </section>
+
     <section class="projects section" id="projects">
       <img class="section-float float-window" src="assets/window.svg" alt="" aria-hidden="true">
       <div class="doodle-arrow doodle-project" aria-hidden="true">↘</div>
@@ -65,24 +73,26 @@
       <p class="section-lead">Cada pieza se abre como una página propia. Con el tiempo, cada una podrá llevar a una demo, un repositorio o una experiencia independiente.</p>
       <div class="project-garden">
         <article class="project-plot plot-green"><img class="project-file-icon" src="assets/web-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A01</span><span class="plot-status">en equipo</span></div><div class="project-visual"><img src="assets/CatalogoClientes.png" alt="Catálogo de videojuegos de LudusERP" style="width:100%;height:100%;object-fit:cover;object-position:top;border:4px solid #654c3f;border-radius:16px;box-shadow:8px 8px 0 rgba(101,76,63,.16)"></div><div class="project-copy"><p class="project-kicker">SPRING BOOT · SECURITY · STRIPE</p><h3>LudusERP</h3><p>Tienda y ERP de videojuegos hecho en equipo. Me encargué de la gestión de clientes, la cesta con pago por Stripe y las notificaciones en tiempo real.</p><a class="project-link" href="projects/ludus-erp.html">entrar al proyecto <span>↗</span></a></div></article>
-        <article class="project-plot plot-pink"><img class="project-file-icon" src="assets/data-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A02</span><span class="plot-status">en desarrollo</span></div><div class="project-visual spring-visual"><div class="browser-mini"><span></span><span></span><span></span><b>/app</b></div><div class="spring-arrow">↓</div><div class="result-chip">Kotlin</div></div><div class="project-copy"><p class="project-kicker">KOTLIN · JETPACK COMPOSE · MVVM</p><h3>Proyecto2App</h3><p>App Android en equipo, con Jetpack Compose y arquitectura MVVM.</p><a class="project-link" href="https://github.com/sandypx22/Proyecto2App" target="_blank" rel="noopener">ver el repositorio <span>↗</span></a></div></article>
-        <article class="project-plot plot-pink"><img class="project-file-icon" src="assets/game-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A03</span><span class="plot-status">en evolución</span></div><div class="project-visual game-grid"><span>×</span><span>○</span><span>×</span><span>○</span><span>×</span><span>○</span><span>×</span><span>○</span><span>·</span></div><div class="project-copy"><p class="project-kicker">JAVA · POO · capas</p><h3>N en raya</h3><p>De un tres en raya sencillo a una arquitectura que pueda crecer con interfaz gráfica e IA.</p><a class="project-link" href="projects/tres-en-raya.html">entrar al proyecto <span>↗</span></a></div></article>
+ <article class="project-plot plot-pink"><img class="project-file-icon" src="assets/data-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A02</span><span class="plot-status">en desarrollo</span></div><div class="project-visual"><img src="assets/fpconnect-miniatura.png" alt="Pantallas del prototipo de FPConnect" style="width:100%;height:100%;object-fit:cover;object-position:top;border:4px solid #654c3f;border-radius:16px;box-shadow:8px 8px 0 rgba(101,76,63,.16)"></div><div class="project-copy"><p class="project-kicker">KOTLIN · ANDROID STUDIO · FIREBASE</p><h3>FPConnect</h3><p>App Android para buscar prácticas de FP, hecha en equipo con Vincent y Nathan. El profesor hace de intermediario entre el alumno y la empresa. Por ahora tenemos el prototipo de las vistas y la app en Kotlin en marcha.</p><a class="project-link" href="projects/fpconnect.html">entrar al proyecto <span>↗</span></a></div></article>
+      <article class="project-plot plot-pink"><img class="project-file-icon" src="assets/game-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A03</span><span class="plot-status">en desarrollo</span></div><div class="project-visual"><img src="assets/asistente-warframe.png" alt="Página del asistente de Warframe con el Cefalón y sus agentes" style="width:100%;height:100%;object-fit:cover;object-position:top;border:4px solid #654c3f;border-radius:16px;box-shadow:8px 8px 0 rgba(101,76,63,.16)"></div><div class="project-copy"><p class="project-kicker">NODE.JS · AGENTES DE IA · WEB</p><h3>Asistente de Warframe</h3><p>Asistente para Warframe hecho con agentes de IA: un equipo de agentes busca en datos reales dónde farmear, precios y recetas, y te lo explica. Aún lo estoy probando y ampliando.</p><a class="project-link" href="projects/asistente-warframe.html">entrar al proyecto <span>↗</span></a></div></article>
         <article class="project-plot plot-green"><img class="project-file-icon" src="assets/network-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A04</span><span class="plot-status">lab</span></div><div class="project-visual socket-visual"><span class="node n1">C</span><span class="wire"></span><span class="node n2">S</span><span class="packet p1"></span><span class="packet p2"></span></div><div class="project-copy"><p class="project-kicker">JAVA · SOCKETS · I/O</p><h3>Cliente ↔ servidor</h3><p>Conexiones, puertos, envío de datos y pequeños servicios para entender qué ocurre en la red.</p><a class="project-link" href="projects/sockets.html">entrar al proyecto <span>↗</span></a></div></article>
-        <article class="project-plot plot-brown"><img class="project-file-icon" src="assets/data-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A05</span><span class="plot-status">datos</span></div><div class="project-visual db-visual"><span class="db-stack s1"></span><span class="db-stack s2"></span><span class="db-stack s3"></span><span class="db-spark">✦</span></div><div class="project-copy"><p class="project-kicker">MONGODB · CRUD · CONSULTAS</p><h3>Data garden</h3><p>Alojamientos, reservas y consultas para practicar persistencia y pensar mejor los datos.</p><a class="project-link" href="projects/mongodb.html">entrar al proyecto <span>↗</span></a></div></article>
-        <article class="project-plot plot-cream"><img class="project-file-icon" src="assets/web-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">A06</span><span class="plot-status">web</span></div><div class="project-visual spring-visual"><div class="browser-mini"><span></span><span></span><span></span><b>/conversor</b></div><div class="spring-arrow">↓</div><div class="result-chip">€ → $</div></div><div class="project-copy"><p class="project-kicker">SPRING BOOT · MVC · THYMELEAF</p><h3>Mini apps web</h3><p>Formularios, rutas, controladores y vistas para aprender a conectar la web con Java.</p><a class="project-link" href="projects/springboot.html">entrar al proyecto <span>↗</span></a></div></article>
+              <article class="project-plot plot-cream"><img class="project-file-icon" src="assets/web-file.svg" alt="" aria-hidden="true"><div class="plot-topline"><span class="plot-index">LAB</span><span class="plot-status">creciendo</span></div><div class="project-visual spring-visual"><div class="browser-mini"><span></span><span></span><span></span><b>/pruebas</b></div><div class="spring-arrow">↓</div><div class="result-chip">€ → $</div></div><div class="project-copy"><p class="project-kicker">SPRING BOOT · MVC · EXPERIMENTOS</p><h3>Laboratorio</h3><p>Mi rincón de pruebas y tonterías: mini apps, ejercicios y cosas que hago para aprender. Se irá llenando poco a poco.</p><a class="project-link" href="projects/springboot.html">ver las pruebas <span>↗</span></a></div></article>
       </div>
     </section>
  
     <section class="toolbox section" id="toolbox">
-      <img class="section-float float-paint" src="assets/paint.svg" alt="" aria-hidden="true">
+            <img class="section-float float-paint" src="assets/paint.svg" alt="" aria-hidden="true">
       <div class="scrap-note scrap-note-two" aria-hidden="true">CTRL + curiosity</div>
-      <div class="section-heading"><span class="section-number">03</span><div><p class="eyebrow">herramientas que voy usando</p><h2>Toolbox, pero sin aburrir.</h2></div></div>
-      <div class="toolbox-world">
-        <div class="tool-orbit orbit-one"><button class="tool" data-detail="Java es mi lenguaje principal ahora mismo.">Java</button><button class="tool" data-detail="Git, GitHub y GitLab para versiones, ramas y trabajo en equipo.">Git</button><button class="tool" data-detail="MongoDB para documentos y consultas.">MongoDB</button></div>
-        <div class="tool-orbit orbit-two"><button class="tool" data-detail="Spring Boot para MVC y backend web.">Spring</button><button class="tool" data-detail="MySQL y PostgreSQL para SQL relacional.">SQL</button><button class="tool" data-detail="HTML, CSS y JavaScript para construir la parte visual.">Web</button><button class="tool" data-detail="Kotlin y Jetpack Compose para apps Android.">Kotlin</button></div>
-        <div class="tool-center"><img src="assets/sprout.svg" alt=""><strong>learning<br>garden</strong><small>toca una herramienta</small></div>
-        <div class="tool-detail" id="toolDetail">Selecciona algo del jardín.</div>
+            <div class="section-heading"><span class="section-number">03</span><div><p class="eyebrow">herramientas que voy usando</p><h2>Toolbox, pero sin aburrir.</h2></div></div>
+          <div class="tb-grid">
+        <article class="tb-card tb-green"><header><span class="tb-n">01</span><h3>Lenguajes</h3></header><ul><li>Java</li><li>Kotlin</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul><p>Java es mi base. Kotlin lo estoy aprendiendo para Android.</p></article>
+        <article class="tb-card tb-pink"><header><span class="tb-n">02</span><h3>Backend</h3></header><ul><li>Spring Boot</li><li>Thymeleaf</li><li>APIs REST</li><li>Sockets</li><li>POO</li></ul><p>MVC, capas separadas y servicios con lógica fuera de los controllers.</p></article>
+        <article class="tb-card tb-brown"><header><span class="tb-n">03</span><h3>Datos</h3></header><ul><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li></ul><p>SQL relacional y documentos NoSQL.</p></article>
+        <article class="tb-card tb-cream"><header><span class="tb-n">04</span><h3>Android</h3></header><ul><li>Kotlin</li><li>Jetpack Compose</li><li>Android Studio</li><li>Firebase</li></ul><p>Lo que uso en la app de prácticas en equipo.</p></article>
+        <article class="tb-card tb-green"><header><span class="tb-n">05</span><h3>Herramientas</h3></header><ul><li>Git</li><li>GitHub</li><li>GitLab</li><li>Docker</li><li>IntelliJ</li><li>VS Code</li><li>NetBeans</li><li>Stripe</li></ul><p>Versiones, ramas y trabajo en equipo.</p></article>
+        <article class="tb-card tb-pink"><header><span class="tb-n">06</span><h3>IA</h3></header><ul><li>Agentes</li><li>Prompts</li><li>Automatización</li><li>Graph API</li><li>Scripting</li></ul><p>Mi asistente de Warframe es un equipo de agentes.</p></article>
       </div>
+      <div id="toolDetail" hidden></div>
     </section>
  
     <section class="now section"><div class="now-board"><div class="now-copy"><p class="eyebrow">currently growing</p><h2>Mi portfolio no está “terminado”. Esa es la gracia.</h2><p>Cada proyecto nuevo irá entrando aquí. Algunos serán serios, otros pequeños experimentos, y otros simplemente ideas visuales que me den ganas de programar.</p></div><div class="now-list"><div><span>01</span><p>Aprender Android con Kotlin y Jetpack Compose</p></div><div><span>02</span><p>Construir Proyecto2App con mi equipo</p></div><div><span>03</span><p>Buscar prácticas en FP dual intensiva</p></div><div><span>04</span><p>Convertir este portfolio en algo cada vez más mío</p></div></div><img class="now-shell" src="assets/shell.svg" alt=""><img class="now-floppy" src="assets/floppy.svg" alt="" aria-hidden="true"></div></section>
@@ -126,5 +136,6 @@
  
   <footer><span>© 2026 Sandra Salazar</span><span>hecho con HTML, CSS, JS y demasiadas ganas de decorar</span></footer>
   <script src="script.js"></script>
+  <script src="hada.js"></script>
 </body>
 </html>
