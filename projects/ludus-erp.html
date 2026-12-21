@@ -77,13 +77,14 @@
     <section class="section" style="padding-top:20px">
       <div class="ludus-part">
         <h2>Mi parte del proyecto</h2>
-        <ul>
-          <li><b>Departamentos:</b> CRUD completo (alta, listado, modificación y borrado).</li>
-          <li><b>Módulo de clientes:</b> listado con buscador y filtros, activar o inactivar cuentas, eliminar con confirmación, aviso de cuenta inactiva y solicitud de activación. Al activar una cuenta, el cliente recibe un correo.</li>
-          <li><b>Cesta y pedidos:</b> una unidad por juego y usuario, asignación de claves de licencia y pago con Stripe.</li>
-          <li><b>Reserva de claves:</b> al iniciar el pago, con bloqueo pesimista para que dos clientes no reciban la misma clave.</li>
-          <li><b>Avisos:</b> correo al gestor de inventario cuando queda poco stock, y notificaciones en tiempo real con WebSockets.</li>
-        </ul>
+      <ul>
+    <li><b>Cesta, pedidos y pago:</b> una unidad por juego y usuario, asignación de claves de licencia al cliente y pago con Stripe.</li>
+    <li><b>Reserva de claves:</b> al iniciar el pago, con bloqueo pesimista en Java para que dos clientes no reciban la misma clave.</li>
+    <li><b>Notificaciones en tiempo real:</b> con WebSockets, para el gestor de clientes (solicitudes de activación) y el gestor de productos (juegos pendientes de revisión).</li>
+    <li><b>Módulo de clientes:</b> listado con buscador y filtros, activar o inactivar cuentas, eliminar con confirmación, aviso de cuenta inactiva y solicitud de activación. Al activar una cuenta, el cliente recibe un correo.</li>
+    <li><b>Avisos de poco stock:</b> correo automático al gestor de inventario cuando quedan pocas claves de un juego.</li>
+    <li><b>CRUDs:</b> Departamentos, Clientes y Ventas. Decisiones de diseño y revisión del código del equipo.</li>
+  </ul>
       </div>
       <div class="ludus-actions">
         <a class="button button-primary" href="https://github.com/sandypx22/LudusERP" target="_blank" rel="noopener">ver el repositorio ↗</a>
